@@ -1,0 +1,9 @@
+/vendor/
+/node_modules/
+.env
+.env.local
+.idea/
+.vscode/
+.DS_Store
+# Do not commit local DB credentials
+db_connect.php
